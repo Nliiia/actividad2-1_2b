@@ -6,7 +6,7 @@
 
 1. Configura `_config.yml` con `baseurl: ""` y `url: "http://NOMBRE-BUCKET.s3-websiteREGION.amazonaws.com"`.
 
-   ![1](images/1.png)
+   ![1](img/1.png)
 
 2. Construye el sitio:
 
@@ -16,7 +16,7 @@
 
 3. Comprueba que `_site/index.html` y `_site/404.html` existen.
 
-   ![2](images/2.png)
+   ![2](img/2.png)
 
 ---
 
@@ -24,15 +24,15 @@
 
 1. Crea un bucket con un nombre único (`NOMBRE-BUCKET`): `iaw-actividad21-2B-apellido-nombre`, en la región de trabajo.
 
-   ![3](images/3.png)
+   ![3](img/3.png)
 
 2. En **Permisos**, desactiva **Bloquear todo el acceso público** y confirma el aviso.
 
-   ![4](images/4.png)
+   ![4](img/4.png)
 
 3. En **Propiedades → Alojamiento de sitios web estáticos**, actívalo con documento de índice `index.html` y documento de error `404.html`.
 
-   ![5](images/5.png)
+   ![5](img/5.png)
 
 4. En **Permisos → Política del bucket**, pega esta política cambiando el nombre:
 
@@ -49,7 +49,7 @@
    }
    ```
 
-   ![6](images/6.png)
+   ![6](img/6.png)
 
 ---
 
@@ -59,13 +59,13 @@
 
 1. En **Objetos → Cargar**, arrastra el contenido de `_site` (no la carpeta).
 
-   ![7](images/7.png)
+   ![7](img/7.png)
 
 Abre el punto de enlace del sitio web que aparece en **Propiedades** y comprueba portada, un post, una página interna y una URL inexistente (debe salir tu 404).
 
-![8](images/8.png)
+![8](img/8.png)
 
-![10](images/10.png)
+![10](img/10.png)
 
-![9](images/9.png)
+![9](img/9.png)
 
