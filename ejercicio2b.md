@@ -65,7 +65,3 @@ Abre el punto de enlace del sitio web que aparece en **Propiedades** y comprueba
 
 ![8](img/8.png)
 
-![10](img/10.png)
-
-![9](img/9.png)
-
